@@ -4,7 +4,7 @@
   "name": "OpenClaw",
   "description": "Run the OpenClaw AI gateway and its local web interface.",
   "version": "2026.9.4",
-  "image": "ghcr.io/containerpak/openclaw@sha256:4080fec3ff51d5e4d30151380835448e500f0838796e6b40a304752ef9f42a4e",
+  "image": "ghcr.io/containerpak/openclaw@sha256:5af9769f0f7d0ca9c5e78543a6916c6274504706d5b0f3a9286fcdd010c24455",
   "binaries": [
     "/usr/bin/openclaw",
     "/usr/bin/openclaw-desktop"
